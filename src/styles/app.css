@@ -1,0 +1,133 @@
+ :root {
+    /* Minimal tokens (real theme work comes in Module 1) */
+    --bg: #0b1220;
+    --panel: rgba(255, 255, 255, 0.06);
+    --text: rgba(255, 255, 255, 0.92);
+    --muted: rgba(255, 255, 255, 0.72);
+    --border: rgba(255, 255, 255, 0.12);
+  
+    --radius: 16px;
+    --gap: 16px;
+  }
+  
+  * { box-sizing: border-box; }
+  
+  body {
+    margin: 0;
+    background: radial-gradient(1200px 800px at 20% 10%, rgba(85, 180, 255, 0.18), transparent 60%),
+                radial-gradient(900px 700px at 80% 30%, rgba(160, 120, 255, 0.16), transparent 55%),
+                var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  }
+  
+  a { color: inherit; }
+  
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+  
+  .header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  
+  .title {
+    font-size: 28px;
+    letter-spacing: 0.2px;
+    margin: 0;
+  }
+  
+  .subtitle {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap);
+  }
+  
+  @media (max-width: 860px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    backdrop-filter: blur(10px);
+    min-height: 240px;
+  }
+  
+  .panelTitle {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+  }
+  
+  .panelHint {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  
+  .title {
+    font-size: 28px;
+    letter-spacing: 0.2px;
+    margin: 0;
+  }
+  
+  .subtitle {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap);
+  }
+  
+  @media (max-width: 860px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    backdrop-filter: blur;
+    min-height: 240px;
+  }
+  
+  .panelTitle {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+  }
+  
+  .panelHint {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.5;
+  }
